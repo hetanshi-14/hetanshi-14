@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi 👋, I'm Hetanshi Soni
 
-<!--
-**hetanshi-14/hetanshi-14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc IT Student  
+📊 Aspiring Data Analyst  
+📈 Turning data into meaningful insights
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+Passionate about working with data and uncovering meaningful insights.  
+Focused on turning raw data into clear, impactful decisions.
+
+---
+
+## 🛠️ Skills
+- Excel
+- SQL (basic)
+- Tableau & Power BI
+- Mongodb
+- Python (basic)
+
+---
+
+## 📂 Projects
+- 📊 Sales Data Analysis  
+- 🧠 Customer Segmentation using K-Means  
+
+---
+
+## 📫 Contact
+- 📧 hetsoni1405@gmail.com
+- 💼 Linkedin: https://www.linkedin.com/in/hetanshisoni14
+
